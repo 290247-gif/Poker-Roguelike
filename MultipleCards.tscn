@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dcy8qannpyqlq"]
+
+[ext_resource type="Script" uid="uid://d2vdx8hiagug0" path="res://Master Control.gd" id="1_y7ddn"]
+[ext_resource type="PackedScene" uid="uid://da3p7fft1ydmg" path="res://Scene.tscn" id="2_gyqe6"]
+
+[node name="Node2D" type="Node2D" unique_id=1451257817]
+script = ExtResource("1_y7ddn")
+button = true
+
+[node name="Node2D" parent="." unique_id=577822438 instance=ExtResource("2_gyqe6")]
+rank = 2
+
+[node name="Node2D2" parent="." unique_id=2060288866 instance=ExtResource("2_gyqe6")]
+rank = 3
+
+[node name="Node2D3" parent="." unique_id=921935863 instance=ExtResource("2_gyqe6")]
+rank = 4
+
+[node name="Node2D4" parent="." unique_id=909461548 instance=ExtResource("2_gyqe6")]
+rank = 5
+
+[node name="Node2D5" parent="." unique_id=107193756 instance=ExtResource("2_gyqe6")]
+
+[node name="Node2D6" parent="." unique_id=861409660 instance=ExtResource("2_gyqe6")]
+rank = 2
+
+[node name="Node2D7" parent="." unique_id=2019430080 instance=ExtResource("2_gyqe6")]

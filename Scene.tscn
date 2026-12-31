@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://da3p7fft1ydmg"]
+
+[ext_resource type="Script" uid="uid://catpjk134jma" path="res://Card.gd" id="1_t6lng"]
+
+[node name="Node2D" type="Node2D" unique_id=2060288866]
+script = ExtResource("1_t6lng")
+suit = "h"
+painted = false
+forged = false
