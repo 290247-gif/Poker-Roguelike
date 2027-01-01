@@ -1,5 +1,7 @@
 extends Node
 
+@export var EnemyName : = "Straightforward"
+
 @export var button: bool = false:
 	set(new_value):
 		if self.is_node_ready():
@@ -7,10 +9,41 @@ extends Node
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	TestPrint()
+
+
 func TestPrint():
 	var best_hand = evaluate_best(self.get_children())
 	print(evaluate_best(self.get_children()))
 	print(best_hand_interpreter(best_hand))
+	#print(preflop_tier([self.get_child(0), self.get_child(1)]))
+	#match preflop_tier([self.get_child(0), self.get_child(1)]):
+		#0:
+			#print("fold")
+		#1:
+			#print("call")
+		#2:
+			#print("bet pot")
+		#3: 
+			#print("call vs shove (& raise)")
+		#4: 
+			#print("shove vs raise (& raise)")
+	
+	
+	# Enemy Instance
+	var enemy = Enemy.new(EnemyName)
+	enemy.print_card()
+	print_rich(enemy.preflop_tier([self.get_child(0), self.get_child(1)]))
+	match enemy.preflop_tier([self.get_child(0), self.get_child(1)]):
+		0:
+			print("fold")
+		1:
+			print("call")
+		2:
+			print("bet pot")
+		3: 
+			print("call vs shove (& raise)")
+		4: 
+			print("shove vs raise (& raise)")
 
 func best_hand_interpreter(best_hand):
 	return str(HAND_NAMES[best_hand[0]], " ", best_hand[1], " high")
@@ -56,7 +89,7 @@ func _combine_recursive(arr: Array, r: int, start: int, current: Array, result: 
 		current.pop_back()
 
 
-
+# Best possible 5-card hand from 5-7 cards
 func evaluate_best(cards):
 	#Return best 5-card score from 5 to 7 cards.
 	
@@ -67,7 +100,7 @@ func evaluate_best(cards):
 	
 
 
-
+# Evaluates 5 cards
 func evaluate_5(cards: Array):
 	# Evaluate a 5-card hand, including illegal hands from deck mutations.
 	var ranks: Array = cards.map(func(c): return c.rank)
