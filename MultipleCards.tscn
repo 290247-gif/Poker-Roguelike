@@ -9,18 +9,21 @@ EnemyName = "LAG"
 button = true
 
 [node name="Node2D" parent="." unique_id=577822438 instance=ExtResource("2_gyqe6")]
-rank = 10
+rank = 2
 
 [node name="Node2D2" parent="." unique_id=2060288866 instance=ExtResource("2_gyqe6")]
-rank = 8
+rank = 4
+suit = "d"
 
 [node name="Node2D3" parent="." unique_id=921935863 instance=ExtResource("2_gyqe6")]
-rank = 4
+rank = 2
+suit = "s"
 
 [node name="Node2D4" parent="." unique_id=909461548 instance=ExtResource("2_gyqe6")]
-rank = 5
+suit = "c"
 
 [node name="Node2D5" parent="." unique_id=107193756 instance=ExtResource("2_gyqe6")]
+rank = 3
 
 [node name="Node2D6" parent="." unique_id=861409660 instance=ExtResource("2_gyqe6")]
 rank = 2
